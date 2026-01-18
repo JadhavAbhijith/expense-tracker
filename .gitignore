@@ -1,0 +1,18 @@
+# Maven
+/target/
+
+# Eclipse
+/.settings/
+/.classpath
+.project
+
+# Logs
+*.log
+
+# Environment files
+.env
+application.properties
+
+# OS files
+.DS_Store
+Thumbs.db
