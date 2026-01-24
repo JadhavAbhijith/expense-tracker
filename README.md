@@ -112,10 +112,15 @@ http://localhost:8080/api
 
 # Example endpoints:
 POST /auth/register
+
 POST /auth/login
+
 GET /dashboard
+
 POST /dashboard/budget
+
 GET /history
+
 GET /reports
 
 ---
@@ -130,6 +135,7 @@ GET /reports
 
 ### Run locally
 mvn clean package
+
 java -jar target/BackendTracker-0.0.1-SNAPSHOT.jar
 
 
