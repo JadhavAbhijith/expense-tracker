@@ -107,10 +107,10 @@ Advanced financial reports & insights:
 
 All APIs are tested using **Postman**.
 
-# Typical base URL:
+## Typical base URL:
 http://localhost:8080/api
 
-# Example endpoints:
+## Example endpoints:
 POST /auth/register
 
 POST /auth/login
